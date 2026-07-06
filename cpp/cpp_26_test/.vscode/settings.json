@@ -1,0 +1,27 @@
+{
+  "files.associations": {
+    "*.log": "ansi",
+    "*.glsl": "cpp",
+    "*.hlsl": "cpp",
+    "*.vert": "cpp",
+    "*.frag": "cpp",
+    "*.glt_plugin": "yaml"
+  },
+  "cSpell.words": [
+    "Blit",
+    "denoising",
+    "glfw",
+    "hlsl",
+    "imgui",
+    "instrumentor",
+    "spirv",
+    "swapchain",
+    "tlas",
+    "VFSPP",
+    "vk_ray"
+  ],
+  "C_Cpp.errorSquiggles": "disabled",
+  "github.copilot.enable": {
+    "*": false
+  }   
+}
